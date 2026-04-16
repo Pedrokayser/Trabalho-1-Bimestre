@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_700">#0F4C81</color>
+    <color name="primary_500">#1F6AA5</color>
+    <color name="accent_gold">#D99A2B</color>
+    <color name="surface_soft">#F4F7FB</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="stroke_soft">#D6DFEA</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

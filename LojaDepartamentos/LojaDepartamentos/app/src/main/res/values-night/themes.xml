@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.LojaDepartamentos" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_700</item>
+        <item name="colorPrimaryVariant">@color/primary_500</item>
+        <item name="colorSecondary">@color/accent_gold</item>
+    </style>
+</resources>
